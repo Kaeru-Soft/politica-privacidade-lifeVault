@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade — VaultLife</title>
+  <meta name="description" content="Política de Privacidade do aplicativo VaultLife, da KaeruSoft.">
+  <link rel="icon" href="icon.png">
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --card: #ffffff;
+      --text: #1c2128;
+      --muted: #57606a;
+      --accent: #1565c0;
+      --border: #dfe4ea;
+      --highlight: #e7f0fb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111418;
+        --card: #1a1f25;
+        --text: #e4e8ed;
+        --muted: #9aa5b1;
+        --accent: #64b5f6;
+        --border: #2b323a;
+        --highlight: #1b2b3d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 8px;
+    }
+    header img { width: 64px; height: 64px; border-radius: 16px; }
+    h1 { font-size: 1.7rem; margin: 0; line-height: 1.2; }
+    .subtitle { color: var(--muted); margin: 4px 0 0; }
+    nav.lang {
+      margin: 20px 0 28px;
+      display: flex;
+      gap: 8px;
+    }
+    nav.lang a {
+      padding: 6px 14px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.9rem;
+      background: var(--card);
+    }
+    nav.lang a:hover { border-color: var(--accent); }
+    article {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 28px 12px;
+      margin-bottom: 32px;
+    }
+    h2 { font-size: 1.15rem; margin: 28px 0 8px; color: var(--accent); }
+    article > h2:first-of-type { margin-top: 0; }
+    .summary {
+      background: var(--highlight);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin: 0 0 8px;
+    }
+    ul { padding-left: 22px; }
+    li { margin: 4px 0; }
+    a { color: var(--accent); }
+    .updated { color: var(--muted); font-size: 0.9rem; }
+    footer { color: var(--muted); font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="Ícone do VaultLife">
+    <div>
+      <h1>VaultLife</h1>
+      <p class="subtitle">Política de Privacidade · Privacy Policy · Política de Privacidad</p>
+    </div>
+  </header>
+
+  <nav class="lang">
+    <a href="#pt" lang="pt-BR">Português</a>
+    <a href="#en" lang="en">English</a>
+    <a href="#es" lang="es">Español</a>
+  </nav>
+
+  <article id="pt" lang="pt-BR">
+    <h2>Política de Privacidade</h2>
+    <p class="updated">Última atualização: 22 de dezembro de 2026</p>
+    <p>O VaultLife é um cofre de documentos para Android desenvolvido pela KaeruSoft. Esta política explica como o aplicativo trata as suas informações.</p>
+    <p class="summary"><strong>Resumo:</strong> seus documentos e tudo o que você faz com eles ficam no seu aparelho. O VaultLife não coleta, não envia e não compartilha nenhum dado pessoal.</p>
+
+    <h2>1. Dados coletados</h2>
+    <p><strong>Nenhum.</strong> O VaultLife não tem a permissão de acesso à internet do Android, não exige conta e não contém serviços de análise de uso, relatório de falhas ou publicidade. A KaeruSoft não recebe seus documentos, seu nome, seu e-mail nem estatísticas de uso.</p>
+
+    <h2>2. Dados armazenados no seu aparelho</h2>
+    <p>Para funcionar, o aplicativo guarda apenas no armazenamento privado do app, no seu aparelho:</p>
+    <ul><li>os documentos (PDFs e imagens) que você digitaliza ou importa;</li>
+    <li>o que você escreve sobre eles: título, notas, categorias, pastas, etiquetas e favoritos;</li>
+    <li>preferências, como tema, idioma, tamanho do texto e tempo de bloqueio, e a data do último backup;</li>
+    <li>as chaves que protegem o cofre, guardadas de forma cifrada com apoio do Android Keystore.</li></ul>
+    <p>Essas informações ficam fora do backup em nuvem do Android, que está desativado no aplicativo.</p>
+
+    <h2>3. Como os dados são protegidos</h2>
+    <ul><li><strong>Os arquivos guardados no cofre são cifrados</strong> com AES-256-GCM. Eles só se abrem com o seu PIN ou com a sua frase de recuperação de 24 palavras.</li>
+    <li><strong>Títulos, notas, categorias, pastas e etiquetas não são cifrados pelo aplicativo.</strong> Eles ficam na área privada do app, que o Android protege do acesso de outros apps. Evite escrever senhas ou números sigilosos nesses campos.</li>
+    <li><strong>Cópias temporárias sem cifra:</strong> as fotos feitas no scanner e os arquivos que você importa passam pelo cache privado do aplicativo e podem permanecer nele depois de guardados no cofre. Veja na seção 6 como apagá-las.</li></ul>
+    <p>A KaeruSoft não conhece o seu PIN nem a sua frase e não consegue recuperar o acesso ao cofre.</p>
+
+    <h2>4. Quando um dado sai do aparelho</h2>
+    <p>Somente quando <strong>você</strong> decide:</p>
+    <ul><li><strong>ao compartilhar ou exportar um documento</strong>, que sai sem cifra. A partir daí vale a política do app ou serviço de destino;</li>
+    <li><strong>ao gerar um arquivo de backup</strong> (<code>.vaultlife</code>), cifrado com uma senha que só você define e salvo onde você escolher. Sem essa senha, ninguém consegue abri-lo.</li></ul>
+    <p>A KaeruSoft não vende, aluga nem compartilha dados, porque não tem acesso a eles.</p>
+
+    <h2>5. Permissões</h2>
+    <p>A única permissão que o VaultLife pede é a da <strong>câmera</strong>, ao abrir o scanner, para fotografar documentos. Você pode recusá-la e continuar importando arquivos.</p>
+    <p>O aplicativo não pede acesso a internet, microfone, localização, contatos, notificações ou a todos os seus arquivos. Na importação, ele recebe somente os arquivos que você escolhe no seletor do Android.</p>
+
+    <h2>6. Exclusão dos dados</h2>
+    <p>Como tudo fica no seu aparelho, a exclusão está sob o seu controle:</p>
+    <ul><li><strong>um documento:</strong> mova-o para a lixeira, de onde ele é excluído depois de 30 dias, ou exclua-o definitivamente antes disso. Até que o banco de dados seja reorganizado, vestígios do título e das notas podem permanecer na área privada do app;</li>
+    <li><strong>as cópias temporárias:</strong> <em>Configurações do Android → Apps → VaultLife → Armazenamento → Limpar cache</em>. Os documentos do cofre não são afetados;</li>
+    <li><strong>tudo:</strong> na mesma tela, <em>Limpar dados</em>, ou desinstale o aplicativo.</li></ul>
+    <p>Apagar tudo é irreversível se você não tiver um backup. Arquivos que você exportou, compartilhou ou salvou como backup fora do aplicativo não são apagados. Não há dados em servidores para excluir.</p>
+
+    <h2>7. Seus direitos</h2>
+    <p>Leis como a LGPD e o GDPR garantem acesso, correção e exclusão dos seus dados pessoais. Como a KaeruSoft não recebe nem armazena dados seus, você exerce esses direitos diretamente no aplicativo. Se tiver dúvidas, escreva para o contato abaixo.</p>
+
+    <h2>8. Crianças</h2>
+    <p>O aplicativo não coleta informações de ninguém, incluindo crianças.</p>
+
+    <h2>9. Alterações nesta política</h2>
+    <p>Se esta política mudar, a nova versão será publicada nesta página, com a data revisada, antes de a mudança entrar em vigor.</p>
+
+    <h2>10. Contato</h2>
+    <p>Dúvidas sobre esta política ou sobre privacidade no VaultLife:<br>KaeruSoft — <a href="mailto:amazingsoft.suporte@gmail.com">amazingsoft.suporte@gmail.com</a></p>
+  </article>
+
+  <article id="en" lang="en">
+    <h2>Privacy Policy</h2>
+    <p class="updated">Last updated: December 22, 2026</p>
+    <p>VaultLife is a document vault for Android developed by KaeruSoft. This policy explains how the app handles your information.</p>
+    <p class="summary"><strong>In short:</strong> your documents and everything you do with them stay on your device. VaultLife does not collect, transmit or share any personal data.</p>
+
+    <h2>1. Data we collect</h2>
+    <p><strong>None.</strong> VaultLife does not have Android's internet permission, requires no account and contains no analytics, crash reporting or advertising services. KaeruSoft does not receive your documents, your name, your email or usage statistics.</p>
+
+    <h2>2. Data stored on your device</h2>
+    <p>To work, the app keeps the following only in its private storage on your device:</p>
+    <ul><li>the documents (PDFs and images) you scan or import;</li>
+    <li>what you write about them: title, notes, categories, folders, tags and favourites;</li>
+    <li>preferences, such as theme, language, text size and auto-lock time, and the date of the last backup;</li>
+    <li>the keys that protect the vault, stored encrypted with the support of the Android Keystore.</li></ul>
+    <p>This information is excluded from Android cloud backups, which are disabled in the app.</p>
+
+    <h2>3. How your data is protected</h2>
+    <ul><li><strong>Files kept in the vault are encrypted</strong> with AES-256-GCM. They open only with your PIN or your 24-word recovery phrase.</li>
+    <li><strong>Titles, notes, categories, folders and tags are not encrypted by the app.</strong> They are kept in the app's private storage, which Android protects from other apps. Avoid writing passwords or confidential numbers in those fields.</li>
+    <li><strong>Unencrypted temporary copies:</strong> photos taken with the scanner and files you import pass through the app's private cache and may remain there after being saved to the vault. Section 6 explains how to delete them.</li></ul>
+    <p>KaeruSoft does not know your PIN or your phrase and cannot recover access to the vault.</p>
+
+    <h2>4. When data leaves your device</h2>
+    <p>Only when <strong>you</strong> decide:</p>
+    <ul><li><strong>when you share or export a document</strong>, which leaves unencrypted. From then on, the destination app's or service's policy applies;</li>
+    <li><strong>when you create a backup file</strong> (<code>.vaultlife</code>), encrypted with a password only you set and saved where you choose. Without that password, nobody can open it.</li></ul>
+    <p>KaeruSoft does not sell, rent or share data, because it has no access to it.</p>
+
+    <h2>5. Permissions</h2>
+    <p>The only permission VaultLife asks for is the <strong>camera</strong>, when you open the scanner, to photograph documents. You can refuse it and still import files.</p>
+    <p>The app does not ask for access to the internet, microphone, location, contacts, notifications or all your files. When importing, it receives only the files you choose in the Android picker.</p>
+
+    <h2>6. Deleting your data</h2>
+    <p>Because everything stays on your device, deletion is under your control:</p>
+    <ul><li><strong>one document:</strong> move it to the trash, from which it is deleted after 30 days, or delete it permanently before that. Until the database is reorganised, traces of its title and notes may remain in the app's private storage;</li>
+    <li><strong>temporary copies:</strong> <em>Android Settings → Apps → VaultLife → Storage → Clear cache</em>. Documents in the vault are not affected;</li>
+    <li><strong>everything:</strong> on the same screen, <em>Clear data</em>, or uninstall the app.</li></ul>
+    <p>Deleting everything cannot be undone unless you have a backup. Files you exported, shared or saved as a backup outside the app are not deleted. There is no server-side data to delete.</p>
+
+    <h2>7. Your rights</h2>
+    <p>Laws such as the LGPD and the GDPR give you rights to access, correct and delete your personal data. Since KaeruSoft neither receives nor stores your data, you exercise those rights directly in the app. If you have questions, write to the contact below.</p>
+
+    <h2>8. Children</h2>
+    <p>The app does not collect information from anyone, including children.</p>
+
+    <h2>9. Changes to this policy</h2>
+    <p>If this policy changes, the new version will be published on this page, with a revised date, before the change takes effect.</p>
+
+    <h2>10. Contact</h2>
+    <p>Questions about this policy or privacy in VaultLife:<br>KaeruSoft — <a href="mailto:amazingsoft.suporte@gmail.com">amazingsoft.suporte@gmail.com</a></p>
+  </article>
+
+  <article id="es" lang="es">
+    <h2>Política de Privacidad</h2>
+    <p class="updated">Última actualización: 22 de diciembre de 2026</p>
+    <p>VaultLife es una caja fuerte de documentos para Android desarrollada por KaeruSoft. Esta política explica cómo la aplicación trata tu información.</p>
+    <p class="summary"><strong>Resumen:</strong> tus documentos y todo lo que haces con ellos se quedan en tu dispositivo. VaultLife no recopila, no envía y no comparte ningún dato personal.</p>
+
+    <h2>1. Datos recopilados</h2>
+    <p><strong>Ninguno.</strong> VaultLife no tiene el permiso de acceso a internet de Android, no exige una cuenta y no contiene servicios de análisis de uso, informes de fallos ni publicidad. KaeruSoft no recibe tus documentos, tu nombre, tu correo ni estadísticas de uso.</p>
+
+    <h2>2. Datos almacenados en tu dispositivo</h2>
+    <p>Para funcionar, la aplicación guarda solo en su almacenamiento privado, en tu dispositivo:</p>
+    <ul><li>los documentos (PDF e imágenes) que escaneas o importas;</li>
+    <li>lo que escribes sobre ellos: título, notas, categorías, carpetas, etiquetas y favoritos;</li>
+    <li>preferencias, como tema, idioma, tamaño del texto y tiempo de bloqueo, y la fecha de la última copia de seguridad;</li>
+    <li>las claves que protegen la caja fuerte, guardadas cifradas con apoyo de Android Keystore.</li></ul>
+    <p>Esta información queda fuera de la copia de seguridad en la nube de Android, que está desactivada en la aplicación.</p>
+
+    <h2>3. Cómo se protegen los datos</h2>
+    <ul><li><strong>Los archivos guardados en la caja fuerte se cifran</strong> con AES-256-GCM. Solo se abren con tu PIN o con tu frase de recuperación de 24 palabras.</li>
+    <li><strong>La aplicación no cifra los títulos, notas, categorías, carpetas ni etiquetas.</strong> Se guardan en su área privada, que Android protege del acceso de otras aplicaciones. Evita escribir contraseñas o números confidenciales en esos campos.</li>
+    <li><strong>Copias temporales sin cifrar:</strong> las fotos hechas con el escáner y los archivos que importas pasan por la caché privada de la aplicación y pueden permanecer en ella después de guardarse. En la sección 6 se explica cómo borrarlas.</li></ul>
+    <p>KaeruSoft no conoce tu PIN ni tu frase y no puede recuperar el acceso a la caja fuerte.</p>
+
+    <h2>4. Cuándo sale un dato del dispositivo</h2>
+    <p>Solo cuando <strong>tú</strong> lo decides:</p>
+    <ul><li><strong>al compartir o exportar un documento</strong>, que sale sin cifrar. A partir de ahí se aplica la política de la aplicación o servicio de destino;</li>
+    <li><strong>al crear un archivo de copia de seguridad</strong> (<code>.vaultlife</code>), cifrado con una contraseña que solo tú defines y guardado donde elijas. Sin esa contraseña, nadie puede abrirlo.</li></ul>
+    <p>KaeruSoft no vende, alquila ni comparte datos, porque no tiene acceso a ellos.</p>
+
+    <h2>5. Permisos</h2>
+    <p>El único permiso que pide VaultLife es el de la <strong>cámara</strong>, al abrir el escáner, para fotografiar documentos. Puedes rechazarlo y seguir importando archivos.</p>
+    <p>La aplicación no pide acceso a internet, micrófono, ubicación, contactos, notificaciones ni a todos tus archivos. Al importar, recibe solo los archivos que eliges en el selector de Android.</p>
+
+    <h2>6. Eliminación de los datos</h2>
+    <p>Como todo está en tu dispositivo, la eliminación está bajo tu control:</p>
+    <ul><li><strong>un documento:</strong> muévelo a la papelera, de donde se elimina después de 30 días, o elimínalo definitivamente antes. Hasta que se reorganice la base de datos, pueden quedar rastros del título y las notas en el área privada de la aplicación;</li>
+    <li><strong>las copias temporales:</strong> <em>Ajustes de Android → Aplicaciones → VaultLife → Almacenamiento → Borrar caché</em>. Los documentos de la caja fuerte no se ven afectados;</li>
+    <li><strong>todo:</strong> en la misma pantalla, <em>Borrar datos</em>, o desinstala la aplicación.</li></ul>
+    <p>Borrar todo es irreversible si no tienes una copia de seguridad. Los archivos que exportaste, compartiste o guardaste como copia fuera de la aplicación no se eliminan. No hay datos en servidores que eliminar.</p>
+
+    <h2>7. Tus derechos</h2>
+    <p>Leyes como la LGPD y el RGPD garantizan el acceso, la corrección y la eliminación de tus datos personales. Como KaeruSoft no recibe ni almacena tus datos, ejerces esos derechos directamente en la aplicación. Si tienes dudas, escribe al contacto de abajo.</p>
+
+    <h2>8. Menores</h2>
+    <p>La aplicación no recopila información de nadie, incluidos los menores.</p>
+
+    <h2>9. Cambios en esta política</h2>
+    <p>Si esta política cambia, la nueva versión se publicará en esta página, con la fecha revisada, antes de que el cambio entre en vigor.</p>
+
+    <h2>10. Contacto</h2>
+    <p>Dudas sobre esta política o sobre la privacidad en VaultLife:<br>KaeruSoft — <a href="mailto:amazingsoft.suporte@gmail.com">amazingsoft.suporte@gmail.com</a></p>
+  </article>
+
+  <footer>© 2026 KaeruSoft</footer>
+</main>
+</body>
+</html>
